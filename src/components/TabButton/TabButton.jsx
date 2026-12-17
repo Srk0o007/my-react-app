@@ -1,8 +1,11 @@
 import './TabButton.css';
 
-export default function TabButton({children, onSelect, isActiveTab}) {
+export default function TabButton({children, isActiveTab, ...props}) {
     return (
        <li>
-        <button className={isActiveTab ? 'active' : ''} onClick={onSelect}>{children}</button></li>
+        <button className={isActiveTab ? 'active' : ''} {...props}>
+            {children}
+        </button>
+       </li>
     );
 }
