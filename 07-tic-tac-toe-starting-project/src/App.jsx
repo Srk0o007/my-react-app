@@ -59,7 +59,7 @@ function deriveGameBoard(gameTurns) {
   return gameBoard;
 }
 function App() {
-  const [players, setPlayer] = useState({ Players })
+  const [players, setPlayer] = useState(Players)
   const [gameTurns, setGameturns] = useState([]);
   const currentPlayer = derivedActiveState(gameTurns);
   const gameBoard = deriveGameBoard(gameTurns)
